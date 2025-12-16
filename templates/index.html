@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FNOL Document Processing Agent</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>FNOL Document Processing Agent</h1>
+                <p>Automated First Notice of Loss Document Processing & Claim Routing</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Tabs -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="upload">Upload Document</button>
+                <button class="tab-btn" data-tab="batch">Batch Processing</button>
+                <button class="tab-btn" data-tab="samples">Sample Documents</button>
+            </div>
+
+            <!-- Tab Contents -->
+            <div class="tab-content">
+                <!-- Upload Tab -->
+                <div id="upload" class="tab-pane active">
+                    <div class="upload-section">
+                        <h2>Upload FNOL Document</h2>
+                        <p>Upload a single FNOL document (TXT, PDF, DOC, DOCX) for processing</p>
+                        
+                        <div class="upload-area" id="uploadArea">
+                            <svg class="upload-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            <h3>Drag and drop your file here</h3>
+                            <p>or</p>
+                            <label for="singleFile" class="file-label">Browse files</label>
+                            <input type="file" id="singleFile" accept=".txt,.pdf,.doc,.docx" hidden>
+                        </div>
+
+                        <div id="fileInfo" class="file-info" style="display: none;">
+                            <p>Selected file: <span id="fileName"></span></p>
+                            <button id="uploadBtn" class="btn btn-primary">Process Document</button>
+                            <button id="clearBtn" class="btn btn-secondary">Clear</button>
+                        </div>
+
+                        <div id="processingIndicator" class="processing-indicator" style="display: none;">
+                            <div class="spinner"></div>
+                            <p>Processing your document...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Batch Tab -->
+                <div id="batch" class="tab-pane">
+                    <div class="batch-section">
+                        <h2>Batch Processing</h2>
+                        <p>Upload multiple FNOL documents for batch processing</p>
+                        
+                        <div class="upload-area" id="batchUploadArea">
+                            <svg class="upload-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                            <h3>Drag and drop multiple files here</h3>
+                            <p>or</p>
+                            <label for="batchFiles" class="file-label">Browse files</label>
+                            <input type="file" id="batchFiles" accept=".txt,.pdf,.doc,.docx" multiple hidden>
+                        </div>
+
+                        <div id="batchFileInfo" class="file-info" style="display: none;">
+                            <p>Selected files: <span id="batchFileCount"></span></p>
+                            <div id="batchFileList" class="file-list"></div>
+                            <button id="batchUploadBtn" class="btn btn-primary">Process Batch</button>
+                            <button id="batchClearBtn" class="btn btn-secondary">Clear</button>
+                        </div>
+
+                        <div id="batchProcessingIndicator" class="processing-indicator" style="display: none;">
+                            <div class="spinner"></div>
+                            <p>Processing your documents...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Samples Tab -->
+                <div id="samples" class="tab-pane">
+                    <div class="samples-section">
+                        <h2>Sample Documents</h2>
+                        <p>Process pre-loaded sample FNOL documents</p>
+                        
+                        <div id="samplesList" class="samples-list">
+                            <p>Loading sample documents...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div id="resultsSection" class="results-section" style="display: none;">
+                <div class="results-header">
+                    <h2>Processing Results</h2>
+                    <button id="closeResultsBtn" class="btn-close">&times;</button>
+                </div>
+
+                <!-- Single Result -->
+                <div id="singleResult" class="result-item" style="display: none;">
+                    <div class="result-card">
+                        <div class="result-header">
+                            <h3 id="resultFileName"></h3>
+                            <span id="resultRoute" class="route-badge"></span>
+                        </div>
+
+                        <div class="result-body">
+                            <div class="result-section">
+                                <h4>Routing Decision</h4>
+                                <p id="resultRouting"></p>
+                            </div>
+
+                            <div class="result-section">
+                                <h4>Reasoning</h4>
+                                <p id="resultReasoning"></p>
+                            </div>
+
+                            <div class="result-section" id="flagsSection" style="display: none;">
+                                <h4>Flags</h4>
+                                <div id="resultFlags" class="flags-container"></div>
+                            </div>
+
+                            <div class="result-section" id="missingSection" style="display: none;">
+                                <h4>Missing Fields</h4>
+                                <div id="resultMissing" class="missing-container"></div>
+                            </div>
+
+                            <div class="result-section">
+                                <h4>Extracted Fields</h4>
+                                <div class="fields-tabs">
+                                    <button class="field-tab-btn active" data-section="policyInformation">Policy</button>
+                                    <button class="field-tab-btn" data-section="incidentInformation">Incident</button>
+                                    <button class="field-tab-btn" data-section="involvedParties">Parties</button>
+                                    <button class="field-tab-btn" data-section="assetDetails">Asset</button>
+                                    <button class="field-tab-btn" data-section="claimInformation">Claim</button>
+                                </div>
+                                <div id="fieldsContent" class="fields-content"></div>
+                            </div>
+
+                            <div class="result-section">
+                                <h4>JSON Output</h4>
+                                <div class="json-output">
+                                    <pre id="jsonOutput"></pre>
+                                    <button id="copyJsonBtn" class="btn btn-sm btn-secondary">Copy JSON</button>
+                                    <button id="downloadJsonBtn" class="btn btn-sm btn-secondary">Download JSON</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Batch Results -->
+                <div id="batchResults" class="batch-results" style="display: none;">
+                    <div class="batch-summary">
+                        <h3>Batch Summary</h3>
+                        <div class="summary-stats">
+                            <div class="stat">
+                                <span class="stat-label">Total Claims</span>
+                                <span class="stat-value" id="summaryTotal">0</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Average Damage</span>
+                                <span class="stat-value" id="summaryAverage">$0</span>
+                            </div>
+                        </div>
+
+                        <h4>Claims by Route</h4>
+                        <div id="routeSummary" class="route-summary"></div>
+
+                        <h4>Flags Detected</h4>
+                        <div id="flagsSummary" class="flags-summary"></div>
+                    </div>
+
+                    <div class="batch-details">
+                        <h3>Individual Results</h3>
+                        <div id="batchResultsList" class="batch-results-list"></div>
+                    </div>
+
+                    <div class="batch-actions">
+                        <button id="downloadBatchJsonBtn" class="btn btn-primary">Download All Results (JSON)</button>
+                        <button id="downloadBatchCsvBtn" class="btn btn-secondary">Download Summary (CSV)</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

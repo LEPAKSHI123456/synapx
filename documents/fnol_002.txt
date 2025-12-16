@@ -1,0 +1,41 @@
+FIRST NOTICE OF LOSS (FNOL) - CLAIM #2024-002
+==============================================
+
+POLICY INFORMATION
+------------------
+Policy Number: POL-2024-567890
+Policyholder Name: Sarah Johnson
+Policy Effective Date: 06/01/2023
+Policy Expiration Date: 06/01/2024
+
+INCIDENT INFORMATION
+--------------------
+Incident Date: 12/08/2024
+Incident Time: 09:15
+Incident Location: Residential property - 456 Pine Avenue, Chicago, IL 60601
+Description: Water damage from burst pipe in second-floor bathroom. Extensive damage to walls, flooring, and personal belongings in adjacent rooms. Initial assessment indicates mold risk.
+
+INVOLVED PARTIES
+----------------
+Claimant: Sarah Johnson
+Claimant Contact: (555) 987-6543, sarah.j@email.com
+Third Party: N/A
+Third Party Contact: N/A
+
+ASSET DETAILS
+-------------
+Asset Type: Residential Property
+Asset ID: PROP-456-PINE-AVE
+Estimated Damage: $45,000
+Water Restoration Company: ServiceMaster Restoration
+
+CLAIM INFORMATION
+-----------------
+Claim Type: Property Damage
+Report Date: 12/09/2024
+Initial Estimate: $45,000
+Attachments: Photos of damage, Initial assessment report
+
+ADDITIONAL NOTES
+----------------
+Water mitigation in progress. Structural assessment pending. Mold inspection scheduled.

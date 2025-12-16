@@ -1,0 +1,41 @@
+FIRST NOTICE OF LOSS (FNOL) - CLAIM #2024-005
+==============================================
+
+POLICY INFORMATION
+------------------
+Policy Number: POL-2024-890123
+Policyholder Name: Robert Williams
+Policy Effective Date: 09/10/2024
+Policy Expiration Date: 09/10/2025
+
+INCIDENT INFORMATION
+--------------------
+Incident Date: 12/01/2024
+Incident Time: 13:20
+Incident Location: Office Building - 321 Commerce Plaza, Boston, MA 02101
+Description: Computer equipment theft from office. Laptop and monitor taken from locked office after hours. Security footage shows fraud - equipment was deliberately staged and removed by employee. Investigation suggests collusion with building security.
+
+INVOLVED PARTIES
+----------------
+Claimant: Robert Williams (Office Manager)
+Claimant Contact: (555) 456-7890, r.williams@company.com
+Third Party: Suspected - Building Security / Employee
+Third Party Contact: Pending investigation
+
+ASSET DETAILS
+-------------
+Asset Type: Office Equipment
+Asset ID: LAPTOP-HP-DEL-2024, MONITOR-LG-27
+Estimated Damage: $3,500
+Actual Asset Value: $3,500
+
+CLAIM INFORMATION
+-----------------
+Claim Type: Theft / Fraud
+Report Date: 12/02/2024
+Initial Estimate: $3,500
+Attachments: Security footage, Police report, Insurance fraud investigation referral
+
+ADDITIONAL NOTES
+----------------
+RED FLAG: Evidence of fraud and staged incident. Investigation underway. Referral to insurance fraud unit recommended. Police involvement confirmed.

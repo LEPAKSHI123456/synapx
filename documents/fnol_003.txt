@@ -1,0 +1,41 @@
+FIRST NOTICE OF LOSS (FNOL) - CLAIM #2024-003
+==============================================
+
+POLICY INFORMATION
+------------------
+Policy Number: POL-2024-678901
+Policyholder Name: Michael Chen
+Policy Effective Date: 03/20/2024
+Policy Expiration Date: 03/20/2025
+
+INCIDENT INFORMATION
+--------------------
+Incident Date: 12/05/2024
+Incident Time: 16:45
+Incident Location: Workplace - 789 Commerce Drive, Denver, CO 80202
+Description: Claimant claims back injury from lifting heavy equipment. Claims started experiencing back pain immediately after incident. Seeking workers compensation coverage.
+
+INVOLVED PARTIES
+----------------
+Claimant: Michael Chen
+Claimant Contact: (555) 234-5678, m.chen@workmail.com
+Employer: TechCorp Industries
+Employer Contact: HR Department - (555) 234-0000
+Third Party: N/A
+
+ASSET DETAILS
+-------------
+Asset Type: N/A
+Asset ID: N/A
+Estimated Damage: $12,000 (medical + wage replacement estimate)
+
+CLAIM INFORMATION
+-----------------
+Claim Type: Bodily Injury
+Report Date: 12/06/2024
+Initial Estimate: $12,000
+Attachments: Medical report (pending), Incident photos, Witness statement
+
+ADDITIONAL NOTES
+----------------
+Claimant under medical care. Follow-up appointment scheduled. Case requires specialist assessment. Consistency with injury narrative needs verification.

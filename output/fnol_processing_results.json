@@ -1,0 +1,203 @@
+[
+  {
+    "documentFile": "fnol_001.txt",
+    "extractedFields": {
+      "policyInformation": {
+        "policy_number": "POL-2024-456789",
+        "policyholder_name": "John Smith",
+        "effective_date": "01/15/2024",
+        "expiration_date": "01/15/2025"
+      },
+      "incidentInformation": {
+        "incident_date": "12/10/2024",
+        "incident_time": "14:30",
+        "location": "123 Oak Street, Springfield, IL 62701",
+        "description": "Vehicle collision with another car at intersection. Significant damage to front bumper and hood. Other vehicle fled the scene."
+      },
+      "involvedParties": {
+        "claimant": "John Smith",
+        "claimant_contact": "(555) 123-4567, john.smith@email.com",
+        "third_party": "Unknown (Hit and run)"
+      },
+      "assetDetails": {
+        "asset_type": "Motor Vehicle",
+        "asset_id": "VIN-2019-TOYOTA-RAV4",
+        "estimated_damage": 8500.0,
+        "make_model_year": "2019 Toyota RAV4"
+      },
+      "claimInformation": {
+        "claim_type": "Property Damage",
+        "report_date": "12/11/2024",
+        "initial_estimate": 8500.0,
+        "attachments": "Police report (filed), Photos of damage (4 images), Quote from repair facility"
+      }
+    },
+    "missingFields": [],
+    "flags": [
+      "FAST_TRACK_ELIGIBLE"
+    ],
+    "recommendedRoute": "Fast-Track Processing",
+    "reasoning": "Estimated damage ($8,500.00) is below fast-track threshold ($25,000)."
+  },
+  {
+    "documentFile": "fnol_002.txt",
+    "extractedFields": {
+      "policyInformation": {
+        "policy_number": "POL-2024-567890",
+        "policyholder_name": "Sarah Johnson",
+        "effective_date": "06/01/2023",
+        "expiration_date": "06/01/2024"
+      },
+      "incidentInformation": {
+        "incident_date": "12/08/2024",
+        "incident_time": "09:15",
+        "location": "Residential property - 456 Pine Avenue, Chicago, IL 60601",
+        "description": "Water damage from burst pipe in second-floor bathroom. Extensive damage to walls, flooring, and personal belongings in adjacent rooms. Initial assessment indicates mold risk."
+      },
+      "involvedParties": {
+        "claimant": "Sarah Johnson",
+        "claimant_contact": "(555) 987-6543, sarah.j@email.com",
+        "third_party": "Unknown (Hit and run)"
+      },
+      "assetDetails": {
+        "asset_type": "Residential Property",
+        "asset_id": "PROP-456-PINE-AVE",
+        "estimated_damage": 45000.0,
+        "make_model_year": "2019 Toyota RAV4"
+      },
+      "claimInformation": {
+        "claim_type": "Property Damage",
+        "report_date": "12/09/2024",
+        "initial_estimate": 45000.0,
+        "attachments": "Photos of damage, Initial assessment report"
+      }
+    },
+    "missingFields": [],
+    "flags": [
+      "HIGH_VALUE_CLAIM"
+    ],
+    "recommendedRoute": "Standard Processing",
+    "reasoning": "Estimated damage ($45,000.00) exceeds fast-track threshold. Requires detailed review."
+  },
+  {
+    "documentFile": "fnol_003.txt",
+    "extractedFields": {
+      "policyInformation": {
+        "policy_number": "POL-2024-678901",
+        "policyholder_name": "Michael Chen",
+        "effective_date": "03/20/2024",
+        "expiration_date": "03/20/2025"
+      },
+      "incidentInformation": {
+        "incident_date": "12/05/2024",
+        "incident_time": "16:45",
+        "location": "Workplace - 789 Commerce Drive, Denver, CO 80202",
+        "description": "Claimant claims back injury from lifting heavy equipment. Claims started experiencing back pain immediately after incident. Seeking workers compensation coverage."
+      },
+      "involvedParties": {
+        "claimant": "Michael Chen",
+        "claimant_contact": "(555) 234-5678, m.chen@workmail.com",
+        "third_party": "Unknown (Hit and run)"
+      },
+      "assetDetails": {
+        "asset_type": "Residential Property",
+        "asset_id": "PROP-456-PINE-AVE",
+        "estimated_damage": 12000.0,
+        "make_model_year": "2019 Toyota RAV4"
+      },
+      "claimInformation": {
+        "claim_type": "Bodily Injury",
+        "report_date": "12/06/2024",
+        "initial_estimate": 12000.0,
+        "attachments": "Medical report (pending), Incident photos, Witness statement"
+      }
+    },
+    "missingFields": [],
+    "flags": [
+      "SPECIALIST_REQUIRED"
+    ],
+    "recommendedRoute": "Specialist Queue",
+    "reasoning": "Claim type 'bodily injury' requires specialist assessment."
+  },
+  {
+    "documentFile": "fnol_004.txt",
+    "extractedFields": {
+      "policyInformation": {
+        "policy_number": "POL-2024-789012",
+        "policyholder_name": "Amanda Rodriguez",
+        "effective_date": "03/20/2024",
+        "expiration_date": "03/20/2025"
+      },
+      "incidentInformation": {
+        "incident_date": "12/12/2024",
+        "incident_time": "11:00",
+        "location": "Workplace - 789 Commerce Drive, Denver, CO 80202",
+        "description": "Theft from storage unit. Multiple items reported missing. Claimant claims highly inconsistent timeline of events. Staged appearance of break-in detected."
+      },
+      "involvedParties": {
+        "claimant": "Amanda Rodriguez",
+        "claimant_contact": "(555) 345-6789",
+        "third_party": "info, asset ID, initial estimate, contact details need updating."
+      },
+      "assetDetails": {
+        "asset_type": "Stored Property",
+        "asset_id": "PROP-456-PINE-AVE",
+        "estimated_damage": 22000.0,
+        "make_model_year": "2019 Toyota RAV4"
+      },
+      "claimInformation": {
+        "claim_type": "Theft",
+        "report_date": "12/13/2024",
+        "initial_estimate": 12000.0,
+        "attachments": "Storage unit photos"
+      }
+    },
+    "missingFields": [],
+    "flags": [
+      "FRAUD_SUSPECTED"
+    ],
+    "recommendedRoute": "Investigation Queue",
+    "reasoning": "High fraud risk detected (score: 0.70). Document contains suspicious language and indicators."
+  },
+  {
+    "documentFile": "fnol_005.txt",
+    "extractedFields": {
+      "policyInformation": {
+        "policy_number": "POL-2024-890123",
+        "policyholder_name": "Robert Williams",
+        "effective_date": "09/10/2024",
+        "expiration_date": "09/10/2025"
+      },
+      "incidentInformation": {
+        "incident_date": "12/01/2024",
+        "incident_time": "13:20",
+        "location": "Office Building - 321 Commerce Plaza, Boston, MA 02101",
+        "description": "Computer equipment theft from office. Laptop and monitor taken from locked office after hours. Security footage shows fraud - equipment was deliberately staged and removed by employee. Investigation suggests collusion with building security."
+      },
+      "involvedParties": {
+        "claimant": "Amanda Rodriguez",
+        "claimant_contact": "(555) 456-7890, r.williams@company.com",
+        "third_party": "Suspected - Building Security / Employee",
+        "third_party_contact": "Pending investigation"
+      },
+      "assetDetails": {
+        "asset_type": "Office Equipment",
+        "asset_id": "LAPTOP-HP-DEL-2024, MONITOR-LG-27",
+        "estimated_damage": 3500.0,
+        "make_model_year": "2019 Toyota RAV4"
+      },
+      "claimInformation": {
+        "claim_type": "Theft / Fraud",
+        "report_date": "12/02/2024",
+        "initial_estimate": 3500.0,
+        "attachments": "Security footage, Police report, Insurance fraud investigation referral"
+      }
+    },
+    "missingFields": [],
+    "flags": [
+      "FRAUD_SUSPECTED"
+    ],
+    "recommendedRoute": "Investigation Queue",
+    "reasoning": "High fraud risk detected (score: 1.00). Document contains suspicious language and indicators."
+  }
+]

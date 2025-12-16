@@ -1,0 +1,42 @@
+FIRST NOTICE OF LOSS (FNOL) - CLAIM #2024-001
+==============================================
+
+POLICY INFORMATION
+------------------
+Policy Number: POL-2024-456789
+Policyholder Name: John Smith
+Policy Effective Date: 01/15/2024
+Policy Expiration Date: 01/15/2025
+
+INCIDENT INFORMATION
+--------------------
+Incident Date: 12/10/2024
+Incident Time: 14:30
+Incident Location: 123 Oak Street, Springfield, IL 62701
+Description: Vehicle collision with another car at intersection. Significant damage to front bumper and hood. Other vehicle fled the scene.
+
+INVOLVED PARTIES
+----------------
+Claimant: John Smith
+Claimant Contact: (555) 123-4567, john.smith@email.com
+Third Party: Unknown (Hit and run)
+Third Party Contact: Not available
+
+ASSET DETAILS
+-------------
+Asset Type: Motor Vehicle
+Asset ID: VIN-2019-TOYOTA-RAV4
+Make/Model/Year: 2019 Toyota RAV4
+Estimated Damage: $8,500
+Repair Facility: Local Auto Repair
+
+CLAIM INFORMATION
+-----------------
+Claim Type: Property Damage
+Report Date: 12/11/2024
+Initial Estimate: $8,500
+Attachments: Police report (filed), Photos of damage (4 images), Quote from repair facility
+
+ADDITIONAL NOTES
+----------------
+Police report filed. Witness information available. Repair quote obtained. Ready for processing.
